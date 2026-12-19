@@ -3,7 +3,7 @@
 [English](README.md) · [Deutsch](README.de.md) · **Magyar**
 
 Minimalista, típusbiztos **Gomoku** (amőba, öt egy sorban) **15 × 15-ös gobanon**, **React 18**, **Vite** és **TypeScript** alapokon – billentyűzetre és érintésre is, rácsos DOM, canvas és játékmotor nélkül. Játssz barátod ellen, vagy három gépi szint ellen egészen az α-β minimaxig, és egy kattintással válthatsz **kövek és fogak** között.
-Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizenöt játékának egyike.
+Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyike.
 
 [![CI](https://github.com/ZoliQua/Gomoku-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Gomoku-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -53,6 +53,9 @@ Minden játék önálló repó, amely a portálba is beilleszthető. Közös a d
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Kártya |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Kártya |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Kártya |
+| ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
+| 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logika |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logika |
 
 ## ✨ Funkciók
 
