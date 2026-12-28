@@ -130,7 +130,7 @@ Minden kör egy arcade futam, a készlet közös `duelRoundScore` függvényéve
 
 Példa: Közepes módban nyerni úgy, hogy a 9. kő van a táblán → 250 × (1 + 216/225) = **490**.
 
-A statisztikapanel mutatja a **Pontokat** (a meccs összege), a **Legjobbat** (a valaha volt legjobb egyetlen kör), az **N–V–D**-t (PvP-ben F–Fe–D), a **Sorozatot** (jelenlegi · a mód legjobbja) és az **Időt** (a köré, szünetet követve).
+A statisztikapanel mutatja a **Pontokat** (a meccs összege), a **Rekordot** (a valaha volt legjobb egyetlen kör), az **N–V–D**-t (PvP-ben F–Fe–D), a **Sorozatot** (jelenlegi · a mód rekordja; telefonon röviden `0 ★3`) és az **Időt** (a köré, szünetet követve).
 A befejezett köröket egyszer rögzítjük a `localStorage`-ban az `arcade.stats.gomoku` alatt (`best`, `plays`, `wins`, `totalScore`, `totalSeconds`, …).
 A PvP-körök nem rangsoroltak: csak játékként számítanak, és soha nem érintik a Legjobbat vagy a ranglistát.
 A módonkénti legjobb sorozatok a `gomoku.highScore.<mode>` alatt vannak (történelmi kulcsnév — sorozatot tárol, nem pontot).

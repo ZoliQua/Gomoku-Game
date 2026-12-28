@@ -4,12 +4,16 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
-## [2.3.3] — 2026-12-27
+## [2.3.3] — 2026-12-28
 
 ### Fixed
 
 - Vendored kit (`src/arcade/`) updated: on phones (up to 640 px) a long stat label wraps to two lines and its column widens to
   fit it, instead of being cut off with an ellipsis; the German “best” label is “Rekord” (“Bestwert” was cut off at 375 px).
+- The Streak value (“0 · best 0”) was cut off in its stat column on phones. Up to 640 px it shows the short “0 ★0” (the best
+  streak smaller and dimmed); screen readers and the tooltip keep the full wording.
+- German round texts and README say “Rekord” as the stat does (they still said “Bestwert”); the Hungarian README names the
+  “Rekord” stat as the game does.
 
 ## [2.3.2] — 2026-12-26
 

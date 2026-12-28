@@ -64,7 +64,7 @@ Jedes Spiel ist ein eigenständiges Repo, das sich auch ins Portal einklinkt. Al
 
 - ⚫⚪ **Klassischer 15 × 15-Goban** mit feinem Raster und 9 Sternpunkten, als Inline-SVG gezeichnet
 - 🎮 **Vier Modi** — PvP (am selben Gerät), Leicht (zufällige KI neben bestehenden Steinen), Mittel (Muster-Heuristik), Schwer (α-β-Minimax mit iterativer Vertiefung)
-- 🏆 **Einheitliche Arcade-Wertung** — jede Runde wird mit der gemeinsamen Duell-Formel gewertet; Punkte, Bestwert, S–N–U, Serie und Zeit in einem Panel
+- 🏆 **Einheitliche Arcade-Wertung** — jede Runde wird mit der gemeinsamen Duell-Formel gewertet; Punkte, Rekord, S–N–U, Serie und Zeit in einem Panel
 - 🔥 **Beste Serien pro Modus** — PvP / Leicht / Mittel / Schwer führen jeweils ihren eigenen Rekord
 - 🔄 **Verlierer beginnt** — der Verlierer der letzten Runde eröffnet die nächste (bei Unentschieden wechselt der Beginn)
 - ⏸️ **Pause** (P / Esc) friert Eingabe, KI und Zeit ein
@@ -130,9 +130,9 @@ Jede Runde ist ein Arcade-Lauf und wird mit dem gemeinsamen `duelRoundScore` des
 
 Beispiel: Ein Sieg im Modus Mittel mit dem 9. Stein auf dem Brett → 250 × (1 + 216/225) = **490**.
 
-Das Statistik-Panel zeigt **Punkte** (Match-Summe), **Bestwert** (beste Einzelrunde aller Zeiten), **S–N–U** (S–W–U bei PvP), **Serie** (aktuell · beste im Modus) und **Zeit** (der Runde, pausenbewusst).
+Das Statistik-Panel zeigt **Punkte** (Match-Summe), **Rekord** (beste Einzelrunde aller Zeiten), **S–N–U** (S–W–U bei PvP), **Serie** (aktuell · Rekord im Modus; auf dem Handy kurz `0 ★3`) und **Zeit** (der Runde, pausenbewusst).
 Beendete Runden werden einmal in `localStorage` unter `arcade.stats.gomoku` erfasst (`best`, `plays`, `wins`, `totalScore`, `totalSeconds`, …).
-PvP-Runden werden nicht gewertet: Sie zählen nur als Spiele und berühren weder den Bestwert noch die Bestenliste.
+PvP-Runden werden nicht gewertet: Sie zählen nur als Spiele und berühren weder den Rekord noch die Bestenliste.
 Beste Serien pro Modus liegen unter `gomoku.highScore.<mode>` (ein historischer Schlüsselname — er speichert Serien, keine Punkte).
 
 ## 💾 Autosave & Fortsetzen

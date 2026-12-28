@@ -131,7 +131,7 @@ Each round is one arcade run, scored with the kit's shared `duelRoundScore` (sam
 Example: winning on Medium with the 9th stone on the board → 250 × (1 + 216/225) = **490**.
 
 The stat panel shows **Points** (the match total), **Best** (best single round ever), **W–L–D** (B–W–D in PvP),
-**Streak** (current · best for the mode) and **Time** (the round, pause-aware).
+**Streak** (current · best for the mode; on phones the short `0 ★3`) and **Time** (the round, pause-aware).
 Finished rounds are recorded once in `localStorage` under `arcade.stats.gomoku` (`best`, `plays`, `wins`, `totalScore`, `totalSeconds`, …).
 PvP rounds are unranked: they count as plays only and never touch Best or the leaderboard.
 Best streaks per mode stay under `gomoku.highScore.<mode>` (a historical key name — it stores streaks, not scores).
