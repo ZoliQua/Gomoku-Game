@@ -3,7 +3,7 @@
 [English](README.md) · **Deutsch** · [Magyar](README.hu.md)
 
 Ein minimalistisches, typsicheres **Gomoku** (Fünf in einer Reihe) auf einem **15 × 15-Goban**, gebaut mit **React 18**, **Vite** und **TypeScript** — für Tastatur und Touch, ein DOM-Raster, kein Canvas, keine Spiel-Engine. Spiele gegen einen Freund oder gegen drei KI-Stufen bis hin zum α-β-Minimax, mit einem Klick zwischen **Steinen und Zähnen** wechseln.
-Läuft eigenständig **und** als eines der einundzwanzig Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
+Läuft eigenständig **und** als eines der vierundzwanzig Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
 
 [![CI](https://github.com/ZoliQua/Gomoku-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Gomoku-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -59,6 +59,9 @@ Jedes Spiel ist ein eigenständiges Repo, das sich auch ins Portal einklinkt. Al
 | 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Strategie |
 | 🀫 Mahjong-Solitär | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Puzzle |
 | 🔤 Worträtsel | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Wortspiel |
+| ⭕ Mühle | [Mill-Game](https://github.com/ZoliQua/Mill-Game) | Strategie |
+| 🎲 Würfelpoker | [Dice-Poker-Game](https://github.com/ZoliQua/Dice-Poker-Game) | Würfel |
+| 🚀 Raketenabwehr | [Missile-Defense-Game](https://github.com/ZoliQua/Missile-Defense-Game) | Shooter |
 
 ## ✨ Features
 

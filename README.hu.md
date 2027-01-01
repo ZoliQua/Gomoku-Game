@@ -3,7 +3,7 @@
 [English](README.md) · [Deutsch](README.de.md) · **Magyar**
 
 Minimalista, típusbiztos **Gomoku** (amőba, öt egy sorban) **15 × 15-ös gobanon**, **React 18**, **Vite** és **TypeScript** alapokon – billentyűzetre és érintésre is, rácsos DOM, canvas és játékmotor nélkül. Játssz barátod ellen, vagy három gépi szint ellen egészen az α-β minimaxig, és egy kattintással válthatsz **kövek és fogak** között.
-Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonegy játékának egyike.
+Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonégy játékának egyike.
 
 [![CI](https://github.com/ZoliQua/Gomoku-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Gomoku-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -59,6 +59,9 @@ Minden játék önálló repó, amely a portálba is beilleszthető. Közös a d
 | 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Stratégia |
 | 🀫 Mahjong pasziánsz | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Logikai |
 | 🔤 Szókitaláló | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Szójáték |
+| ⭕ Malom | [Mill-Game](https://github.com/ZoliQua/Mill-Game) | Stratégia |
+| 🎲 Kockapóker | [Dice-Poker-Game](https://github.com/ZoliQua/Dice-Poker-Game) | Kocka |
+| 🚀 Rakétavédelem | [Missile-Defense-Game](https://github.com/ZoliQua/Missile-Defense-Game) | Lövöldözős |
 
 ## ✨ Funkciók
 
